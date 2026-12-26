@@ -38,7 +38,7 @@ India's split of parliamentary seats between states has been frozen on the 1971 
 - Matched the 2026 Delimitation Bill's 824-seat allocation for all 36 states and union territories.
 - Showed that counting adults instead of all residents gives the five southern states 18 more seats at 824 than pure population does.
 
-[Live demo](https://sahil-37.github.io/india-delimitation-simulator/) | [Code](https://github.com/sahil-37/india-delimitation-simulator)
+[Live demo](https://sahil-37.github.io/india-delimitation-simulator/) · [Code](https://github.com/sahil-37/india-delimitation-simulator)
 
 ---
 
