@@ -28,6 +28,20 @@ Welcome to my Data Science & AI portfolio! I specialize in **machine learning**,
 
 ---
 
+### Lok Sabha Seat Simulator
+**Tech:** JavaScript, HTML/CSS, Python, Pandas, Census of India data  
+
+India's split of parliamentary seats between states has been frozen on the 1971 Census. Updating it means choosing between equal votes for every citizen and protecting the voice of states that slowed their population growth early. This tool lets anyone test that trade-off and see which states gain or lose.
+
+**Highlights:**
+- Built an interactive simulator covering all 36 states and union territories, with adjustable house size, formula weights and three rounding methods.
+- Matched the 2026 Delimitation Bill's 824-seat allocation for all 36 states and union territories.
+- Showed that counting adults instead of all residents gives the five southern states 18 more seats at 824 than pure population does.
+
+[Live demo](https://sahil-37.github.io/india-delimitation-simulator/) | [Code](https://github.com/sahil-37/india-delimitation-simulator)
+
+---
+
 
 ## 📊 Skills Summary
 
